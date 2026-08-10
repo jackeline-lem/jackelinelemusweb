@@ -1,0 +1,5 @@
+Add your final traditional resume PDF to this folder and rename it:
+
+resume.pdf
+
+The homepage is already linked to ./resume.pdf.
